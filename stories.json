@@ -1,15 +1,15 @@
 {
-  "updated": "2026-11-29T18:32:31Z",
+  "updated": "2026-11-30T01:07:40Z",
   "stories": [
+    {
+      "site": "Barna.News",
+      "title": "Barcelona faces a cool, cloudy Monday",
+      "url": "https://barna.news/barcelona-faces-a-cool-cloudy-monday/"
+    },
     {
       "site": "Barna.News",
       "title": "Shuttle buses set for Galván Real concert in Barcelona",
       "url": "https://barna.news/shuttle-buses-set-for-galvan-real/"
-    },
-    {
-      "site": "Barna.News",
-      "title": "Barcelona's Largest Natural Ice Rink Opens at La Maquinista",
-      "url": "https://barna.news/barcelona-s-largest-natural-ice-rink/"
     }
   ]
 }
