@@ -100,7 +100,7 @@ jobs:
 
           stories = []
           stories += fetch_top_two('https://barna.news/rss/',     'Barna.News')
-          stories += fetch_top_two('https://catalan.news/rss/',   'Catalan.News')
+          # Catalan.News closed on 17th Oct 2026; its feed is no longer carried.
           # EXPECTED TO CARRY NOTHING, deliberately, as of 12 August 2026.
           # retroshell.com points at the WooCommerce shop by choice: the shop
           # is the main site, not the Ghost newsroom. There is also no
