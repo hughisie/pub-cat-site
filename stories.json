@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-21T19:40:44Z",
+  "updated": "2026-12-22T01:58:10Z",
   "stories": [
+    {
+      "site": "Barna.News",
+      "title": "Catalunya Sud industrial estate expansion gets initial approval",
+      "url": "https://barna.news/catalunya-sud-industrial-estate/"
+    },
     {
       "site": "Barna.News",
       "title": "Bellvitge pelvic pain team has assessed 60 patients",
       "url": "https://barna.news/bellvitge-pelvic-pain-team-has-assessed/"
-    },
-    {
-      "site": "Barna.News",
-      "title": "Pimec calls for fair funding and full Rodalies transfer",
-      "url": "https://barna.news/pimec-calls-for-fair-funding-and-full/"
     }
   ]
 }
