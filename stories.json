@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-29T18:15:20Z",
+  "updated": "2026-12-29T23:51:47Z",
   "stories": [
+    {
+      "site": "Barna.News",
+      "title": "Catalonia pilots sharing of private medical scans",
+      "url": "https://barna.news/catalonia-pilots-sharing-of-private/"
+    },
     {
       "site": "Barna.News",
       "title": "ERC reports two unlicensed shops in Sant Martí",
       "url": "https://barna.news/erc-reports-two-unlicensed-shops-in/"
-    },
-    {
-      "site": "Barna.News",
-      "title": "Vall d'Hebron ranks fourth in Spain's hospital index",
-      "url": "https://barna.news/vall-d-hebron-ranks-fourth-in-spain-s/"
     }
   ]
 }
